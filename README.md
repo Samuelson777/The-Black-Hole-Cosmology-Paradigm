@@ -23,7 +23,7 @@ The included `index.html` file acts as an interactive cosmological journal, tran
 * **Holographic Boundary Simulator:** A visual demonstration of the Covariant Entropy Bound, showing how 3D volume properties emerge from 2D boundary data.
 
 ## Run the application:
-Simply double-click [](https://samuelson777.github.io/The-Black-Hole-Cosmology-Paradigm/) to open it in any modern web browser (Chrome, Firefox, Safari, Edge).
+Simply double-click [Are We Really In A Black Hole?](https://samuelson777.github.io/The-Black-Hole-Cosmology-Paradigm/) to open it in any modern web browser (Chrome, Firefox, Safari, Edge).
 
 ## 🔬 Core Concepts Explored
 Torsion-Mediated Bounce: How Einstein-Cartan spacetime torsion prevents infinite density at the center of a black hole, triggering an internal "Big Bounce."
