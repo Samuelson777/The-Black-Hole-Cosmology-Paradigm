@@ -40,8 +40,8 @@ While standard cosmology relies on the ad-hoc additions of Cosmic Inflation and 
 Ultimately, the proposition that we reside inside a black hole bridges the gap between general relativity and quantum mechanics. Future data from gravitational wave observatories (like LISA) and precise measurements of Cosmic Microwave Background parity anomalies will be the final acid tests needed to confirm if our cosmic horizon is, indeed, the inside of a black hole.
 
 ## 📄 License
-This project is licensed under the MIT License - see the LICENSE file for details
-This work is licensed under a **Creative Commons Attribution 4.0 International License.**
+- This project is licensed under the MIT License - see the LICENSE file for details
+- This work is also licensed under a **Creative Commons Attribution 4.0 International License.**
 
 * **Paradigm Toggles:** Side-by-side comparative analysis of standard Lambda-CDM models versus Black Hole Genesis (White Hole expansion).
 
